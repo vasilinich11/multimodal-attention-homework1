@@ -1,0 +1,64 @@
+{
+  "original": {
+    "passed": 7,
+    "total": 17,
+    "failed": [
+      "positional_encoding_matches_formula",
+      "positional_encoding_starts_at_zero_position",
+      "layernorm_normalizes_each_token_separately",
+      "layernorm_is_independent_of_other_batch_elements",
+      "attention_matches_reference_implementation",
+      "attention_weights_sum_to_one_over_keys",
+      "attention_scale_depends_on_sqrt_d_k",
+      "attention_respects_causal_mask",
+      "generate_respects_top_k_one",
+      "generate_switches_model_to_eval"
+    ]
+  },
+  "positions_only": {
+    "passed": 9,
+    "total": 17,
+    "failed": [
+      "layernorm_normalizes_each_token_separately",
+      "layernorm_is_independent_of_other_batch_elements",
+      "attention_matches_reference_implementation",
+      "attention_weights_sum_to_one_over_keys",
+      "attention_scale_depends_on_sqrt_d_k",
+      "attention_respects_causal_mask",
+      "generate_respects_top_k_one",
+      "generate_switches_model_to_eval"
+    ]
+  },
+  "normalization_only": {
+    "passed": 10,
+    "total": 17,
+    "failed": [
+      "positional_encoding_matches_formula",
+      "positional_encoding_starts_at_zero_position",
+      "attention_matches_reference_implementation",
+      "attention_weights_sum_to_one_over_keys",
+      "attention_scale_depends_on_sqrt_d_k",
+      "attention_respects_causal_mask",
+      "no_future_leak_in_model"
+    ]
+  },
+  "softmax_only": {
+    "passed": 11,
+    "total": 17,
+    "failed": [
+      "positional_encoding_matches_formula",
+      "positional_encoding_starts_at_zero_position",
+      "layernorm_normalizes_each_token_separately",
+      "layernorm_is_independent_of_other_batch_elements",
+      "generate_respects_top_k_one",
+      "generate_switches_model_to_eval"
+    ]
+  },
+  "all_fixed": {
+    "passed": 17,
+    "total": 17,
+    "failed": []
+  },
+  "source_sha256": "af1246686c97b87886b2dae8c4dd36a2991e11450dff898b5f97af3c7401ea8b",
+  "diagnostic_seed": 0
+}

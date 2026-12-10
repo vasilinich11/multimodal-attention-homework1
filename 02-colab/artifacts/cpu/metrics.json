@@ -1,0 +1,111 @@
+{
+  "variant_seed": 42,
+  "train_seed": 0,
+  "generation_seed": 2026,
+  "config": {
+    "vocab_size": 19,
+    "context_size": 64,
+    "d_model": 128,
+    "n_heads": 4,
+    "n_layers": 2,
+    "d_ff": 512,
+    "dropout": 0.1
+  },
+  "steps": 600,
+  "batch_size": 32,
+  "optimizer": "AdamW",
+  "lr": 0.0003,
+  "optimizer_settings": {
+    "lr": 0.0003,
+    "betas": [
+      0.9,
+      0.999
+    ],
+    "eps": 1e-08,
+    "weight_decay": 0.01,
+    "amsgrad": false,
+    "maximize": false,
+    "foreach": null,
+    "capturable": false,
+    "differentiable": false,
+    "fused": null,
+    "decoupled_weight_decay": true
+  },
+  "corpus_length": 9600,
+  "phrase_length": 48,
+  "vocabulary": [
+    " ",
+    ".",
+    "а",
+    "в",
+    "г",
+    "е",
+    "з",
+    "и",
+    "л",
+    "м",
+    "н",
+    "о",
+    "п",
+    "р",
+    "с",
+    "т",
+    "у",
+    "ц",
+    "я"
+  ],
+  "corpus_sha256": "3bf9196a3eb5036b4daec5f8a6d5794aeee8ee967407bc2f85a5f3d017aef6e5",
+  "parameters": 400640,
+  "batch_loss_first": 3.184384822845459,
+  "batch_loss_last": 0.036880478262901306,
+  "probe": [
+    {
+      "updates": 0,
+      "probe_loss": 3.188035011291504
+    },
+    {
+      "updates": 100,
+      "probe_loss": 0.3303980231285095
+    },
+    {
+      "updates": 200,
+      "probe_loss": 0.050327952951192856
+    },
+    {
+      "updates": 300,
+      "probe_loss": 0.03694697096943855
+    },
+    {
+      "updates": 400,
+      "probe_loss": 0.026043154299259186
+    },
+    {
+      "updates": 500,
+      "probe_loss": 0.02384168654680252
+    },
+    {
+      "updates": 600,
+      "probe_loss": 0.02222500927746296
+    }
+  ],
+  "training_seconds_with_probe": 36.5561848469988,
+  "environment": {
+    "python": "3.12.14",
+    "platform": "Linux-7.3.7-1-cachyos-x86_64-with-glibc2.44",
+    "torch": "2.15.0+cpu",
+    "numpy": "2.5.5",
+    "matplotlib": "3.11.2",
+    "device": "cpu",
+    "device_name": "",
+    "cuda": null,
+    "cudnn": null,
+    "threads": 2,
+    "deterministic_algorithms": true
+  },
+  "generation": {
+    "prompt": "а",
+    "max_new_tokens": 200,
+    "temperature": 0.8,
+    "top_k": 10
+  }
+}
